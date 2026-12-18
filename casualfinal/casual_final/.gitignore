@@ -1,0 +1,6 @@
+data/
+results/_quick/
+figures/_quick/
+__pycache__/
+*.pyc
+.vscode/
